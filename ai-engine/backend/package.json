@@ -1,0 +1,18 @@
+{
+  "name": "edgeveil-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express backend for EdgeVeil Module 7",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mqtt": "^5.18.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

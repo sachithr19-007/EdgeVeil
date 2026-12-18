@@ -1,0 +1,20 @@
+# EdgeVeil Module 1 - AI object detection
+# Python 3.11
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+pytest>=8.0.0
+
+# Module 7 - backend REST API (metadata only).
+Flask>=3.0.0
+
+# Module 9 - MQTT communication with Eclipse Paho.
+paho-mqtt>=2.0.0
+
+# Module 4 - sensor fusion. pyserial is needed only for the real ESP32 port.
+# The simulator, the fusion tests and Modules 1-3 run without it.
+pyserial>=3.5
+
+# ultralytics installs PyTorch and torchvision. On a CPU-only machine use the
+# CPU wheels to save space:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu

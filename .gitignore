@@ -1,0 +1,53 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+npm-debug.log*
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Runtime files
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated media and temporary files
+output/
+
+# Private datasets and runtime databases
+data/
+input/faces/
+*.mp4
+*.db-*
+**/input/faces/
+
+# Sample input media (keep documentation only)
+ai-engine/input/*
+!ai-engine/input/README.md

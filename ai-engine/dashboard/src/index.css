@@ -1,0 +1,92 @@
+:root {
+  --bg: #070808;
+  --bg-elev: #0b0d0d;
+  --sidebar: #0a0c0c;
+  --card: #111414;
+  --card-2: #151919;
+  --card-hover: #181d1c;
+  --border: #1e2423;
+  --border-strong: #2a3230;
+  --text: #f4f7f6;
+  --text-2: #c3ccc8;
+  --muted: #7f8c87;
+  --mint: #58e0a8;
+  --mint-soft: rgba(88, 224, 168, 0.12);
+  --mint-border: rgba(88, 224, 168, 0.28);
+  --coral: #ff6b6b;
+  --coral-soft: rgba(255, 107, 107, 0.12);
+  --coral-border: rgba(255, 107, 107, 0.28);
+  --amber: #e8b45a;
+  --amber-soft: rgba(232, 180, 90, 0.12);
+  --amber-border: rgba(232, 180, 90, 0.28);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.02), 0 12px 32px rgba(0, 0, 0, 0.28);
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  color-scheme: dark;
+  font-family: var(--font);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(88, 224, 168, 0.25);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #262e2c transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #262e2c;
+  border-radius: 999px;
+}
